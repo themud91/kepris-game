@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kepris, un Tetris en JavaScript vanilla.">
+  <title>Kepris</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>KEPRIS</h1>
+
+    <div id="layout">
+      <canvas id="board" width="300" height="600"></canvas>
+
+      <aside id="panel">
+        <canvas id="next" width="120" height="120"></canvas>
+        <p><span data-i18n="score">Score</span> <strong id="score">0</strong></p>
+        <p><span data-i18n="level">Niveau</span> <strong id="level">1</strong></p>
+        <p><span data-i18n="lines">Lignes</span> <strong id="lines">0</strong></p>
+        <p><span data-i18n="best">Record</span> <strong id="best">0</strong></p>
+      </aside>
+    </div>
+
+    <p id="help" data-i18n="help"></p>
+
+    <div id="touch-controls">
+      <button data-action="left" aria-label="left">&larr;</button>
+      <button data-action="rotate" aria-label="rotate">&#8635;</button>
+      <button data-action="right" aria-label="right">&rarr;</button>
+      <button data-action="down" aria-label="down">&darr;</button>
+      <button data-action="drop" aria-label="drop">&#8615;</button>
+      <button data-action="pause" aria-label="pause">II</button>
+    </div>
+
+    <select id="lang" aria-label="Langue">
+      <option value="fr">FR</option>
+      <option value="en">EN</option>
+      <option value="es">ES</option>
+    </select>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Guillermo Perez</p>
+  </footer>
+
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
